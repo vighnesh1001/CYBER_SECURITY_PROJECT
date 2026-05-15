@@ -1,0 +1,16 @@
+services:
+  db:
+    image: postgres:15-alpine
+    container_name: secure_notes_db
+    environment:
+      POSTGRES_DB: secure_notes
+      POSTGRES_USER: django_user
+      POSTGRES_PASSWORD: strong_db_password_123!
+    ports:
+      - "5433:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    restart: unless-stopped
+
+volumes:
+  postgres_data:

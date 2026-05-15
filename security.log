@@ -1,0 +1,142 @@
+[2026-05-15 04:55:13,158] ERROR - django.security.DisallowedHost - Invalid HTTP_HOST header: 'testserver'. You may need to add 'testserver' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "/home/vighnesh/Cyber_security_project/venv/lib/python3.10/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/vighnesh/Cyber_security_project/venv/lib/python3.10/site-packages/django/utils/deprecation.py", line 133, in __call__
+    response = self.process_request(request)
+  File "/home/vighnesh/Cyber_security_project/venv/lib/python3.10/site-packages/django/middleware/common.py", line 48, in process_request
+    host = request.get_host()
+  File "/home/vighnesh/Cyber_security_project/venv/lib/python3.10/site-packages/django/http/request.py", line 151, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: 'testserver'. You may need to add 'testserver' to ALLOWED_HOSTS.
+[2026-05-15 04:56:06,044] ERROR - django.security.DisallowedHost - Invalid HTTP_HOST header: 'testserver'. You may need to add 'testserver' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "/home/vighnesh/Cyber_security_project/venv/lib/python3.10/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/vighnesh/Cyber_security_project/venv/lib/python3.10/site-packages/django/utils/deprecation.py", line 133, in __call__
+    response = self.process_request(request)
+  File "/home/vighnesh/Cyber_security_project/venv/lib/python3.10/site-packages/django/middleware/common.py", line 48, in process_request
+    host = request.get_host()
+  File "/home/vighnesh/Cyber_security_project/venv/lib/python3.10/site-packages/django/http/request.py", line 151, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: 'testserver'. You may need to add 'testserver' to ALLOWED_HOSTS.
+[2026-05-15 04:56:06,076] ERROR - django.security.DisallowedHost - Invalid HTTP_HOST header: 'testserver'. You may need to add 'testserver' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "/home/vighnesh/Cyber_security_project/venv/lib/python3.10/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/vighnesh/Cyber_security_project/venv/lib/python3.10/site-packages/django/utils/deprecation.py", line 133, in __call__
+    response = self.process_request(request)
+  File "/home/vighnesh/Cyber_security_project/venv/lib/python3.10/site-packages/django/middleware/common.py", line 48, in process_request
+    host = request.get_host()
+  File "/home/vighnesh/Cyber_security_project/venv/lib/python3.10/site-packages/django/http/request.py", line 151, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: 'testserver'. You may need to add 'testserver' to ALLOWED_HOSTS.
+[2026-05-15 04:57:08,683] ERROR - django.security.DisallowedHost - Invalid HTTP_HOST header: 'testserver'. You may need to add 'testserver' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "/home/vighnesh/Cyber_security_project/venv/lib/python3.10/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/vighnesh/Cyber_security_project/venv/lib/python3.10/site-packages/django/utils/deprecation.py", line 133, in __call__
+    response = self.process_request(request)
+  File "/home/vighnesh/Cyber_security_project/venv/lib/python3.10/site-packages/django/middleware/common.py", line 48, in process_request
+    host = request.get_host()
+  File "/home/vighnesh/Cyber_security_project/venv/lib/python3.10/site-packages/django/http/request.py", line 151, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: 'testserver'. You may need to add 'testserver' to ALLOWED_HOSTS.
+[2026-05-15 04:57:08,693] ERROR - django.security.DisallowedHost - Invalid HTTP_HOST header: 'testserver'. You may need to add 'testserver' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "/home/vighnesh/Cyber_security_project/venv/lib/python3.10/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/vighnesh/Cyber_security_project/venv/lib/python3.10/site-packages/django/utils/deprecation.py", line 133, in __call__
+    response = self.process_request(request)
+  File "/home/vighnesh/Cyber_security_project/venv/lib/python3.10/site-packages/django/middleware/common.py", line 48, in process_request
+    host = request.get_host()
+  File "/home/vighnesh/Cyber_security_project/venv/lib/python3.10/site-packages/django/http/request.py", line 151, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: 'testserver'. You may need to add 'testserver' to ALLOWED_HOSTS.
+[2026-05-15 05:20:53,906] WARNING - django.request - Unauthorized: /api/auth/me/
+[2026-05-15 05:20:53,906] WARNING - django.request - Unauthorized: /api/auth/me/
+[2026-05-15 05:21:29,254] WARNING - django.request - Bad Request: /api/auth/register/
+[2026-05-15 05:21:41,328] WARNING - django.request - Bad Request: /api/auth/register/
+[2026-05-15 05:21:50,770] WARNING - django.request - Bad Request: /api/auth/register/
+[2026-05-15 05:22:27,792] WARNING - django.request - Unauthorized: /api/auth/login/
+[2026-05-15 05:22:32,735] WARNING - django.request - Unauthorized: /api/auth/login/
+[2026-05-15 05:23:24,121] WARNING - django.request - Unauthorized: /api/auth/me/
+[2026-05-15 05:23:26,240] WARNING - django.request - Unauthorized: /api/auth/me/
+[2026-05-15 05:23:27,059] WARNING - django.request - Unauthorized: /api/auth/me/
+[2026-05-15 05:23:28,742] WARNING - django.request - Unauthorized: /api/auth/me/
+[2026-05-15 05:23:29,432] WARNING - django.request - Unauthorized: /api/auth/me/
+[2026-05-15 05:23:29,471] WARNING - django.request - Forbidden: /api/auth/login/
+[2026-05-15 05:23:51,530] WARNING - django.request - Unauthorized: /api/auth/login/
+[2026-05-15 05:24:34,946] WARNING - django.request - Bad Request: /api/auth/register/
+[2026-05-15 05:24:53,884] WARNING - django.request - Unauthorized: /api/auth/me/
+[2026-05-15 05:24:55,895] WARNING - django.request - Unauthorized: /api/auth/me/
+[2026-05-15 05:24:58,091] WARNING - django.request - Unauthorized: /api/auth/me/
+[2026-05-15 05:24:59,192] WARNING - django.request - Unauthorized: /api/auth/me/
+[2026-05-15 05:24:59,711] WARNING - django.request - Unauthorized: /api/auth/me/
+[2026-05-15 05:24:59,749] WARNING - django.request - Forbidden: /api/auth/login/
+[2026-05-15 05:25:02,027] WARNING - django.request - Unauthorized: /api/auth/me/
+[2026-05-15 05:25:02,028] WARNING - django.request - Unauthorized: /api/auth/me/
+[2026-05-15 05:25:16,595] WARNING - django.request - Forbidden: /api/auth/login/
+[2026-05-15 05:25:29,676] WARNING - django.request - Forbidden: /api/auth/login/
+[2026-05-15 05:25:31,336] WARNING - django.request - Forbidden: /api/auth/login/
+[2026-05-15 05:26:28,183] WARNING - django.request - Unauthorized: /api/auth/login/
+[2026-05-15 05:26:39,260] WARNING - django.request - Unauthorized: /api/auth/login/
+[2026-05-15 05:26:40,258] WARNING - django.request - Unauthorized: /api/auth/login/
+[2026-05-15 05:31:03,747] WARNING - django.request - Unauthorized: /api/auth/me/
+[2026-05-15 05:31:05,401] WARNING - django.request - Unauthorized: /api/auth/me/
+[2026-05-15 05:31:06,545] WARNING - django.request - Unauthorized: /api/auth/me/
+[2026-05-15 05:31:06,767] WARNING - django.request - Unauthorized: /api/auth/me/
+[2026-05-15 05:31:06,975] WARNING - django.request - Unauthorized: /api/auth/me/
+[2026-05-15 05:31:07,007] WARNING - django.request - Forbidden: /api/auth/login/
+[2026-05-15 05:31:08,731] WARNING - django.request - Forbidden: /api/auth/login/
+[2026-05-15 05:32:34,128] WARNING - django.request - Unauthorized: /api/auth/me/
+[2026-05-15 05:32:34,139] WARNING - django.request - Unauthorized: /api/auth/me/
+[2026-05-15 05:34:52,338] WARNING - django.request - Unauthorized: /api/auth/me/
+[2026-05-15 05:34:52,340] WARNING - django.request - Unauthorized: /api/auth/me/
+[2026-05-15 05:34:54,035] WARNING - django.request - Unauthorized: /api/auth/me/
+[2026-05-15 05:34:54,036] WARNING - django.request - Unauthorized: /api/auth/me/
+[2026-05-15 05:35:05,216] WARNING - django.request - Unauthorized: /api/auth/me/
+[2026-05-15 05:35:05,216] WARNING - django.request - Unauthorized: /api/auth/me/
+[2026-05-15 07:21:06,934] WARNING - django.request - Unauthorized: /api/auth/csrf/
+[2026-05-15 07:21:06,942] WARNING - django.request - Unauthorized: /api/auth/logout/
+[2026-05-15 07:21:22,128] WARNING - django.request - Unauthorized: /api/auth/csrf/
+[2026-05-15 07:21:22,132] WARNING - django.request - Unauthorized: /api/auth/login/
+[2026-05-15 07:21:27,084] WARNING - django.request - Unauthorized: /api/auth/csrf/
+[2026-05-15 07:21:27,092] WARNING - django.request - Unauthorized: /api/auth/login/
+[2026-05-15 07:21:58,106] WARNING - django.request - Unauthorized: /api/auth/csrf/
+[2026-05-15 07:21:58,110] WARNING - django.request - Unauthorized: /api/auth/register/
+[2026-05-15 07:22:11,327] WARNING - django.request - Unauthorized: /api/auth/csrf/
+[2026-05-15 07:22:11,335] WARNING - django.request - Unauthorized: /api/auth/register/
+[2026-05-15 07:22:22,974] WARNING - django.request - Unauthorized: /api/auth/csrf/
+[2026-05-15 07:22:22,981] WARNING - django.request - Unauthorized: /api/auth/register/
+[2026-05-15 07:22:31,793] WARNING - django.request - Unauthorized: /api/auth/csrf/
+[2026-05-15 07:22:31,800] WARNING - django.request - Unauthorized: /api/auth/register/
+[2026-05-15 07:23:02,183] WARNING - django.request - Unauthorized: /api/auth/csrf/
+[2026-05-15 07:23:02,186] WARNING - django.request - Unauthorized: /api/auth/login/
+[2026-05-15 07:25:13,979] WARNING - django.request - Unauthorized: /api/auth/csrf/
+[2026-05-15 07:25:13,982] WARNING - django.request - Unauthorized: /api/auth/register/
+[2026-05-15 07:28:11,427] WARNING - django.request - Unauthorized: /api/auth/me/
+[2026-05-15 07:28:11,427] WARNING - django.request - Unauthorized: /api/auth/me/
+[2026-05-15 07:28:30,758] WARNING - django.request - Bad Request: /api/auth/register/
+[2026-05-15 07:29:15,797] WARNING - django.request - Bad Request: /api/auth/register/
+[2026-05-15 07:45:54,476] WARNING - django.request - Unauthorized: /api/auth/login/
+[2026-05-15 07:48:20,800] WARNING - django.request - Unauthorized: /api/auth/login/
+[2026-05-15 07:48:21,608] WARNING - django.request - Unauthorized: /api/auth/login/
+[2026-05-15 07:48:22,336] WARNING - django.request - Unauthorized: /api/auth/login/
+[2026-05-15 07:48:23,163] WARNING - django.request - Unauthorized: /api/auth/login/
+[2026-05-15 07:48:23,924] WARNING - django.request - Unauthorized: /api/auth/login/
+[2026-05-15 07:48:24,775] WARNING - django.request - Forbidden: /api/auth/login/
+[2026-05-15 07:48:59,836] WARNING - django.request - Unauthorized: /api/auth/login/
+[2026-05-15 07:49:10,016] WARNING - django.request - Unauthorized: /api/auth/login/
+[2026-05-15 07:49:14,774] WARNING - django.request - Unauthorized: /api/auth/login/
+[2026-05-15 07:49:15,565] WARNING - django.request - Unauthorized: /api/auth/login/
+[2026-05-15 07:49:16,444] WARNING - django.request - Unauthorized: /api/auth/login/
+[2026-05-15 07:49:23,221] WARNING - django.request - Forbidden: /api/auth/login/
+[2026-05-15 07:49:27,635] WARNING - django.request - Forbidden: /api/auth/login/
+[2026-05-15 07:49:28,953] WARNING - django.request - Forbidden: /api/auth/login/
+[2026-05-15 07:54:31,946] WARNING - django.request - Unauthorized: /api/auth/login/
+[2026-05-15 07:54:40,804] WARNING - django.request - Unauthorized: /api/auth/login/
+[2026-05-15 07:54:59,921] WARNING - django.request - Bad Request: /api/auth/register/
+[2026-05-15 07:57:06,520] WARNING - django.request - Unauthorized: /api/notes/
+[2026-05-15 07:57:40,476] WARNING - django.request - Unauthorized: /api/notes/
+[2026-05-15 12:40:26,710] WARNING - django.request - Forbidden: /api/notes/
